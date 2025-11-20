@@ -1,0 +1,8 @@
+id,name,lat,lon,type
+D001,Weinbergstrasse, 47.379163, 8.544330,Single Induction Loop
+D002,Sonneggstrasse,47.378201, 8.547874,Camera
+D003,Neumühlequai,47.379592, 8.542136,Double Induction Loop
+D004,Bahnhofbrücke,47.377008, 8.542241,Bluetooth
+D005,Voltastrasse,47.377781, 8.554710,Transcality AG
+
+
