@@ -32,7 +32,7 @@ Interactive Traffic Data Analysis - AI-Powered Insights in Your Browser
 
 ### 1. Install Dependencies
 ```bash
-cd Transcality-analyzer
+cd transcality-analaizer
 npm install
 ```
 
@@ -59,9 +59,4 @@ Sample datasets are included in `public/sample-data/`:
 - **Mapping:** MapLibre GL (open-source)
 - **Charts:** Chart.js
 - **Data Parsing:** Papa Parse, shapefile
-
-## 📝 License
-
-MIT License - Built for traffic engineers and data analysts ❤️
-
 
